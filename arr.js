@@ -55,5 +55,28 @@
 
 
 
+const student = {
+  name: "Aysel",
+  age: 20,
+  scores: [90, 85, 78]
+};
+
+console.log(student.age);
+console.log(student.name);
+
+let scores = [90, 85, 78];
+
+
+let sum = 0;
+for (let i = 0; i < scores.length; i++) {
+  sum += scores[i];
+}
+
+let average = sum / scores.length;
+
+console.log(average);
+
+
+
 
     
